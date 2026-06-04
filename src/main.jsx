@@ -89,11 +89,11 @@ function App() {
 
       <section className="hero" id="top">
         <div className="hero-copy">
-          <p className="eyebrow">Software engineer | CS and mathematics at NYU</p>
-          <h1>Hanqi Liu builds reliable software across web, AI, cloud, and mobile.</h1>
+          <p className="eyebrow">Software engineer | NYU Tandon</p>
+          <h1>Hanqi Liu</h1>
           <p className="hero-text">
-            Computer Science and Mathematics student at NYU Tandon with hands-on engineering experience in full-stack products,
-            machine learning systems, Android applications, and cloud deployments.
+            Computer Science and Mathematics student building reliable software across full-stack products, applied AI systems,
+            cloud deployments, and mobile applications.
           </p>
           <div className="hero-actions" aria-label="Primary actions">
             <a className="button primary" href="/MyWeb/Hanqi_Liu_Resume.pdf" download>
@@ -109,9 +109,6 @@ function App() {
               <Code2 size={20} aria-hidden="true" />
             </a>
           </div>
-        </div>
-        <div className="hero-visual" aria-label="Abstract technical workspace illustration">
-          <img src="/MyWeb/hero-technology.png" alt="Abstract software architecture panels with cloud, AI, and mobile interface elements" />
         </div>
       </section>
 
