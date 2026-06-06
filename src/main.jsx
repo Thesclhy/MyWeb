@@ -159,12 +159,14 @@ function App() {
                 <span>{project.label}</span>
                 <ArrowUpRight size={18} aria-hidden="true" />
               </div>
-              <h3>{project.name}</h3>
-              <p>{project.description}</p>
-              <div className="metric-list">
-                {project.metrics.map((metric) => (
-                  <span key={metric}>{metric}</span>
-                ))}
+              <div className="project-body">
+                <h3>{project.name}</h3>
+                <p>{project.description}</p>
+                <div className="metric-list">
+                  {project.metrics.map((metric) => (
+                    <span key={metric}>{metric}</span>
+                  ))}
+                </div>
               </div>
             </article>
           ))}
