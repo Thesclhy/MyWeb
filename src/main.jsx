@@ -14,12 +14,12 @@ import {
 import './styles.css';
 
 const profileSignals = [
-  'Software Engineering',
-  'Full-stack Systems',
-  'Applied AI / ML',
-  'Mobile Development',
+  'Software Engineer',
   'NYU Tandon',
-  'June 2026 Internship',
+  'Full-stack Development',
+  'Applied AI',
+  'Cloud Systems',
+  'Mobile Development',
 ];
 
 const highlights = [
@@ -64,17 +64,17 @@ const experiences = [
 const projects = [
   {
     name: 'SocialAI',
-    label: 'AI social platform',
+    label: 'Full-stack social platform',
     description:
-      'Go and React social platform with post creation, feed generation, JWT authentication, Elasticsearch search, and OpenAI DALL-E image generation.',
+      'Full-stack social platform built with Go and React, including post creation, feed generation, JWT authentication, Elasticsearch search, and OpenAI DALL-E image generation.',
     stack: ['Go', 'React', 'JWT', 'Elasticsearch', 'OpenAI'],
     metrics: ['10,000+ simulated posts', '50,000+ searchable entries', 'Sub-second search'],
   },
   {
     name: 'Agent AI',
-    label: 'Document Q&A',
+    label: 'Document question answering',
     description:
-      'RAG system using GPT-4, LangChain, Elasticsearch hybrid search, React speech recognition, and a Node.js Express backend on Google App Engine.',
+      'RAG document question answering system using GPT-4, LangChain, Elasticsearch hybrid search, React speech recognition, and a Node.js Express backend on Google App Engine.',
     stack: ['GPT-4', 'LangChain', 'React', 'Node.js', 'Google App Engine'],
     metrics: ['500+ PDF corpus', '92% factual QA accuracy', 'Under 2s average response'],
   },
@@ -82,7 +82,7 @@ const projects = [
     name: 'MiniSpotify',
     label: 'Android music app',
     description:
-      'Native Kotlin app using Jetpack Compose, MVVM, Hilt, Retrofit, Room, and ExoPlayer for a smooth streaming and offline favorites experience.',
+      'Android music application built with Kotlin, Jetpack Compose, MVVM, Hilt, Retrofit, Room, ExoPlayer, offline caching, and media playback.',
     stack: ['Kotlin', 'Jetpack Compose', 'Room', 'Retrofit', 'ExoPlayer'],
     metrics: ['100+ song mock API', '30% better test coverage', '40% fewer repeated calls'],
   },
@@ -105,11 +105,11 @@ function App() {
 
       <section className="hero" id="top">
         <div className="hero-copy">
-          <p className="eyebrow">Software engineer | NYU Tandon</p>
+          <p className="eyebrow">Software Engineer | NYU Tandon</p>
           <h1>Hanqi Liu</h1>
           <p className="hero-text">
-            Computer Science and Mathematics student building reliable full-stack products, applied AI systems, cloud
-            deployments, and mobile applications.
+            NYU Tandon Computer Science and Mathematics student building reliable full-stack development projects,
+            applied AI systems, cloud systems, and mobile applications.
           </p>
           <div className="hero-actions" aria-label="Primary actions">
             <a className="button primary" href="/MyWeb/Hanqi_Liu_Resume.pdf" download>
